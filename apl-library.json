@@ -1,20 +1,20 @@
 {
-  "name": "typeid_python",
-  "package": "typeid-python",
-  "version": "1.0.0",
-  "title": "مكتبة typeid_python — مكتبة typeid للغة APL للغة APL",
-  "description": "مكتبة typeid للغة APL. كلمات عربية للغة APL تلف حزمة typeid.",
-  "entry": "typeid_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "typeid-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "typeid_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-typeid_python"
+ "name": "typeid_python",
+ "package": "typeid-python",
+ "version": "1.0.0",
+ "title": "مكتبة typeid_python للغة APL",
+ "description": "مكتبة typeid للغة APL. كلمات عربية للغة APL تلف حزمة typeid.",
+ "entry": "typeid_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "typeid-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "typeid_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-typeid_python"
 }
