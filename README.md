@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة typeid_python للغة APL
 
 مكتبة typeid للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `typeid`.
